@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tamyr: Steppe of Ancestors — экшен-рогалик</title>
+  <meta name="description" content="Tamyr: Steppe of Ancestors — 2.5D экшен-рогалик на Godot 4 по мотивам казахской мифологии: батыр Кайсар, корни Байтерека, дары духов степи и домбра.">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Dr<span>Huun</span></a>
+    <nav>
+      <a href="../index.html">Главная</a>
+      <a href="#about">Об игре</a>
+      <a href="#gallery">Скриншоты</a>
+      <a href="#tech">Технологии</a>
+      <a href="https://github.com/DrHuun" rel="me">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<div class="game-hero" style="background-image:url('../assets/img/hub-yurt.jpg')">
+  <div class="wrap">
+    <span class="kicker">Action Roguelite · бета в разработке</span>
+    <h1>Tamyr: <em>Steppe of Ancestors</em></h1>
+    <p class="lead">Тамыр: Степь Предков. Степь осквернила Мгла Кара-Тұман, и корни Байтерека гниют. Кайсар, хранитель родового огня, уходит по тропе в корни — и возвращается к очагу, сколько бы раз ни пал.</p>
+    <div class="chips">
+      <span class="chip">Godot 4.7</span>
+      <span class="chip">Windows · Android</span>
+      <span class="chip">Клавиатура, мышь, геймпад, сенсор</span>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section id="about">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>3</b><span>биома и босса</span></div>
+        <div class="stat"><b>5</b><span>видов оружия с аспектами</span></div>
+        <div class="stat"><b>6</b><span>духов степи с дарами</span></div>
+        <div class="stat"><b>5</b><span>кюев для домбры</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2>Поход в корни Байтерека</h2>
+        <p class="sub" style="margin-bottom:0">Три биома по шесть комнат и владыка в конце каждого. После каждой комнаты — награда и выбор из двух дверей: дар духа, пепел, лавка караванщика, испытание на время или «Спор Духов».</p>
+        <ul class="clean">
+          <li>Рывок с неуязвимостью и идеальное уклонение сквозь удар.</li>
+          <li>Акробатика: бег по стене, отскок с ударом сверху, зацеп за уступ, подкат.</li>
+          <li>Броня элитных врагов ломается тяжёлыми ударами, отбрасывание в стены наносит урон.</li>
+          <li>Каждая опасная атака заранее подсвечивается на земле.</li>
+        </ul>
+      </div>
+      <div class="frame"><img src="../assets/img/boss.jpg" alt="Бой с Жезтырнақ на арене" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split rev">
+      <div class="frame"><img src="../assets/img/hub-fire.jpg" alt="Стойбище Предков: очаг, юрта и сундук" loading="lazy"></div>
+      <div>
+        <h2>Стойбище Предков</h2>
+        <p class="sub" style="margin-bottom:0">Между походами герой возвращается к родовому костру. Здесь остаётся всё, что не сгорает со смертью.</p>
+        <ul class="clean">
+          <li>Оружейная: меч, копьё, щит, лук и перчатки, у каждого — аспекты легендарных батыров.</li>
+          <li>Сандық — вечная прокачка за Пепел Тамыра.</li>
+          <li>Манекен в рогатом шлеме считает урон в секунду.</li>
+          <li>Әже Ұлжан, Дух-Корень и кузнец ведут сюжет после каждого похода.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2>Домбра у костра</h2>
+        <p class="sub" style="margin-bottom:0">Сыграйте кюй без ошибок — и он станет «музыкальным зарядом» на следующий поход: быстрее рывок, замедление времени при уклонении, скорость бега, темп атак или урон.</p>
+        <ul class="clean">
+          <li>Струны синтезируются кодом, без записей инструмента.</li>
+          <li>Лады выбираются мышью, клавишами или стиком, удары — вниз, вверх и тремоло.</li>
+        </ul>
+      </div>
+      <div class="frame"><img src="../assets/img/dombra.jpg" alt="Мини-игра с домброй" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split rev">
+      <div class="frame"><img src="../assets/img/boons.jpg" alt="Инспектор даров духов" loading="lazy"></div>
+      <div>
+        <h2>Дары шести духов</h2>
+        <p class="sub" style="margin-bottom:0">Тенгри, Ай-Мерген, Умай, Жер-Су, Ерлик и Көкбөрі меняют обычную атаку, особую атаку и рывок или дают пассивные эффекты. У даров есть редкость и уровни.</p>
+        <ul class="clean">
+          <li>Инспектор даров показывает действующие числа каждого эффекта.</li>
+          <li>Энциклопедия духов в главном меню — все дары и их описания.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Враги степи</h2>
+      <p class="sub">Стражи и нечисть из мифологии кочевников. Часть врагов уже переведена в 3D со скелетной анимацией.</p>
+      <div class="bestiary">
+        <figure><img src="../assets/img/enemy-balbal.jpg" alt="Балбал-страж" loading="lazy"><figcaption><b>Балбал-страж</b>Каменное изваяние воина. Медленный, в броне, бьёт сверху и рассыпается при гибели.</figcaption></figure>
+        <figure><img src="../assets/img/enemy-wolf.jpg" alt="Көкжал" loading="lazy"><figcaption><b>Көкжал</b>Волк скверны со светящимися шрамами. Быстрый, атакует прыжком.</figcaption></figure>
+        <figure><img src="../assets/img/enemy-zhest.jpg" alt="Жезтырнақ" loading="lazy"><figcaption><b>Жезтырнақ</b>Владыка первого биома с медными когтями: рывки, прыжки и призыв.</figcaption></figure>
+        <figure><img src="../assets/img/enemy-khan.jpg" alt="Первый хан" loading="lazy"><figcaption><b>Первый хан</b>Тень бессмертия — финальный противник, зеркало самого героя.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <h2>Скриншоты</h2>
+      <p class="sub">Кадры из текущей сборки для ПК.</p>
+      <div class="gallery">
+        <a href="../assets/img/title.jpg"><figure><img src="../assets/img/title.jpg" alt="Главное меню" loading="lazy"><figcaption>Главное меню</figcaption></figure></a>
+        <a href="../assets/img/hub-yurt.jpg"><figure><img src="../assets/img/hub-yurt.jpg" alt="Юрта и святилище" loading="lazy"><figcaption>Юрта Кайсара и святилище Байтерека</figcaption></figure></a>
+        <a href="../assets/img/combat.jpg"><figure><img src="../assets/img/combat.jpg" alt="Бой в осквернённой степи" loading="lazy"><figcaption>Осквернённая степь</figcaption></figure></a>
+        <a href="../assets/img/boss.jpg"><figure><img src="../assets/img/boss.jpg" alt="Босс" loading="lazy"><figcaption>Бой с Жезтырнақ</figcaption></figure></a>
+        <a href="../assets/img/codex.jpg"><figure><img src="../assets/img/codex.jpg" alt="Энциклопедия духов" loading="lazy"><figcaption>Энциклопедия духов</figcaption></figure></a>
+        <a href="../assets/img/armory.jpg"><figure><img src="../assets/img/armory.jpg" alt="Оружейная" loading="lazy"><figcaption>Оружейная: оружие и аспекты</figcaption></figure></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tech">
+    <div class="wrap">
+      <h2>Как это сделано</h2>
+      <p class="sub">Игра собрана на Godot 4.7 (Forward+). 3D-модели не рисуются вручную: их строят Python-скрипты для Blender, поэтому любую модель можно пересобрать одной командой.</p>
+      <div class="pipeline">
+        <div class="card"><h3>Blender-скрипты</h3><p>Меш, материалы, риг и клипы героя, оружия, врагов и объектов хаба.</p></div>
+        <div class="card"><h3>Экспорт в GLB</h3><p>Скелет, анимации и сокеты для оружия переносятся в Godot без ручной правки.</p></div>
+        <div class="card"><h3>Сцены Godot</h3><p>Модели подключаются к существующей логике: бой и ИИ остаются в GDScript.</p></div>
+        <div class="card"><h3>Проверка</h3><p>Автотесты, бот для полного похода и сцены, снимающие скриншоты.</p></div>
+      </div>
+
+      <h2 style="margin-top:54px">Управление</h2>
+      <p class="sub">На ПК — клавиатура с мышью или геймпад. На телефоне — экранный джойстик и кнопки, расположение которых можно настроить.</p>
+      <table class="keys">
+        <tr><th>Действие</th><th>Клавиатура и мышь</th><th>Геймпад</th></tr>
+        <tr><td>Движение</td><td>W A S D</td><td>левый стик</td></tr>
+        <tr><td>Обычная и особая атака</td><td>ЛКМ / ПКМ</td><td>X / Y</td></tr>
+        <tr><td>Рывок</td><td>Shift</td><td>B</td></tr>
+        <tr><td>Прыжок, отскок от стены</td><td>Пробел</td><td>A</td></tr>
+        <tr><td>Подкат</td><td>C</td><td>RB</td></tr>
+        <tr><td>Действие</td><td>E</td><td>LB</td></tr>
+        <tr><td>Дары духов</td><td>Tab</td><td>Back</td></tr>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ornament">◆</div>
+    <p style="margin-top:18px">Tamyr: Steppe of Ancestors — проект в разработке. <a href="../index.html">← К портфолио</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
