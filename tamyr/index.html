@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tamyr: Steppe of Ancestors — экшен-рогалик</title>
-  <meta name="description" content="Tamyr: Steppe of Ancestors — 2.5D экшен-рогалик на Godot 4 по мотивам казахской мифологии: батыр Кайсар, корни Байтерека, дары духов степи и домбра.">
+  <meta name="description" content="Tamyr: Steppe of Ancestors — 2.5D экшен-рогалик на Godot 4 по мотивам казахской мифологии: батыр Кайсар, четыре региона Байтерека, дары десяти духов степи и домбра. Версия 1.1.0.">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -15,6 +15,7 @@
     <nav>
       <a href="../index.html">Главная</a>
       <a href="#about">Об игре</a>
+      <a href="#new">1.1.0</a>
       <a href="#gallery">Скриншоты</a>
       <a href="#tech">Технологии</a>
       <a href="https://github.com/DrHuun" rel="me">GitHub</a>
@@ -24,13 +25,14 @@
 
 <div class="game-hero" style="background-image:url('../assets/img/hub-yurt.jpg')">
   <div class="wrap">
-    <span class="kicker">Action Roguelite · бета в разработке</span>
+    <span class="kicker">Action Roguelite · версия 1.1.0 · в разработке</span>
     <h1>Tamyr: <em>Steppe of Ancestors</em></h1>
     <p class="lead">Тамыр: Степь Предков. Степь осквернила Мгла Кара-Тұман, и корни Байтерека гниют. Кайсар, хранитель родового огня, уходит по тропе в корни — и возвращается к очагу, сколько бы раз ни пал.</p>
     <div class="chips">
       <span class="chip">Godot 4.7</span>
       <span class="chip">Windows · Android</span>
       <span class="chip">Клавиатура, мышь, геймпад, сенсор</span>
+      <span class="chip">7 языков</span>
     </div>
   </div>
 </div>
@@ -39,9 +41,9 @@
   <section id="about">
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>3</b><span>биома и босса</span></div>
+        <div class="stat"><b>4</b><span>региона и 7 владык</span></div>
         <div class="stat"><b>5</b><span>видов оружия с аспектами</span></div>
-        <div class="stat"><b>6</b><span>духов степи с дарами</span></div>
+        <div class="stat"><b>10</b><span>духов степи с дарами</span></div>
         <div class="stat"><b>5</b><span>кюев для домбры</span></div>
       </div>
     </div>
@@ -51,7 +53,7 @@
     <div class="wrap split">
       <div>
         <h2>Поход в корни Байтерека</h2>
-        <p class="sub" style="margin-bottom:0">Три биома по шесть комнат и владыка в конце каждого. После каждой комнаты — награда и выбор из двух дверей: дар духа, пепел, лавка караванщика, испытание на время или «Спор Духов».</p>
+        <p class="sub" style="margin-bottom:0">Четыре региона — осквернённая степь, корни Байтерека, чертог Ерлика и крона — по шесть комнат и владыка в конце каждого. После каждой комнаты — награда и выбор из двух дверей: дар духа, пепел, лавка караванщика, встреча без боя или «Спор Духов».</p>
         <ul class="clean">
           <li>Рывок с неуязвимостью и идеальное уклонение сквозь удар.</li>
           <li>Акробатика: бег по стене, отскок с ударом сверху, зацеп за уступ, подкат.</li>
@@ -73,7 +75,8 @@
           <li>Оружейная: меч, копьё, щит, лук и перчатки, у каждого — аспекты легендарных батыров.</li>
           <li>Сандық — вечная прокачка за Пепел Тамыра.</li>
           <li>Манекен в рогатом шлеме считает урон в секунду.</li>
-          <li>Әже Ұлжан, Дух-Корень и кузнец ведут сюжет после каждого похода.</li>
+          <li>Әже Ұлжан, Дух-Корень и кузнец ведут сюжет после каждого похода — до развязки и концовки.</li>
+          <li>Между походами — асыки, жамбы ату, күрес и бәйге; летопись походов и 22 достижения.</li>
         </ul>
       </div>
     </div>
@@ -97,8 +100,8 @@
     <div class="wrap split rev">
       <div class="frame"><img src="../assets/img/boons.jpg" alt="Инспектор даров духов" loading="lazy"></div>
       <div>
-        <h2>Дары шести духов</h2>
-        <p class="sub" style="margin-bottom:0">Тенгри, Ай-Мерген, Умай, Жер-Су, Ерлик и Көкбөрі меняют обычную атаку, особую атаку и рывок или дают пассивные эффекты. У даров есть редкость и уровни.</p>
+        <h2>Дары десяти духов</h2>
+        <p class="sub" style="margin-bottom:0">Тенгри, Ай-Мерген, Умай, Жер-Су, Ерлик, Көкбөрі, Самұрық, Қамбар, Қорқыт и Қыдыр меняют обычную атаку, особую атаку и рывок или дают пассивные эффекты. У даров есть редкость и уровни.</p>
         <ul class="clean">
           <li>Инспектор даров показывает действующие числа каждого эффекта.</li>
           <li>Энциклопедия духов в главном меню — все дары и их описания.</li>
@@ -115,7 +118,28 @@
         <figure><img src="../assets/img/enemy-balbal.jpg" alt="Балбал-страж" loading="lazy"><figcaption><b>Балбал-страж</b>Каменное изваяние воина. Медленный, в броне, бьёт сверху и рассыпается при гибели.</figcaption></figure>
         <figure><img src="../assets/img/enemy-wolf.jpg" alt="Көкжал" loading="lazy"><figcaption><b>Көкжал</b>Волк скверны со светящимися шрамами. Быстрый, атакует прыжком.</figcaption></figure>
         <figure><img src="../assets/img/enemy-zhest.jpg" alt="Жезтырнақ" loading="lazy"><figcaption><b>Жезтырнақ</b>Владыка первого биома с медными когтями: рывки, прыжки и призыв.</figcaption></figure>
-        <figure><img src="../assets/img/enemy-khan.jpg" alt="Первый хан" loading="lazy"><figcaption><b>Первый хан</b>Тень бессмертия — финальный противник, зеркало самого героя.</figcaption></figure>
+        <figure><img src="../assets/img/enemy-khan.jpg" alt="Первый хан" loading="lazy"><figcaption><b>Первый хан</b>Тень бессмертия, владыка чертога Ерлика — зеркало самого героя.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="new">
+    <div class="wrap">
+      <h2>Что нового в 1.1.0</h2>
+      <p class="sub">Последнее обновление — о том, чтобы в игру было удобнее войти и было зачем в неё вернуться.</p>
+      <div class="pipeline">
+        <div class="card"><h3>Комнаты-встречи</h3><p>Путник у костра, алтарь Мглы, курган павшего батыра: боя нет, зато есть выбор из трёх исходов — и только один на комнату.</p></div>
+        <div class="card"><h3>Новые враги</h3><p>По одному на регион: копейщик с рывком по полосе, заклинатель корней, дух-светильник, который взрывается сам, и дух ветра с кольцом искр.</p></div>
+        <div class="card"><h3>Концовка</h3><p>После сцены у очага — эпилог, итоги игрока и титры. Для победивших — семь испытаний Әже с прибавкой к Пеплу.</p></div>
+        <div class="card"><h3>Удобство</h3><p>Подсказки первого похода, сила тряски экрана, размер интерфейса, контрастные зоны опасности, удар удержанием, сохранение с запасной копией.</p></div>
+      </div>
+      <div class="gallery" style="margin-top:22px">
+        <a href="../assets/img/v11-meeting.jpg"><figure><img src="../assets/img/v11-meeting.jpg" alt="Комната-встреча: курган павшего" loading="lazy"><figcaption>Встреча: курган павшего</figcaption></figure></a>
+        <a href="../assets/img/v11-roots.jpg"><figure><img src="../assets/img/v11-roots.jpg" alt="Корни Байтерека" loading="lazy"><figcaption>Корни Байтерека</figcaption></figure></a>
+        <a href="../assets/img/v11-hall.jpg"><figure><img src="../assets/img/v11-hall.jpg" alt="Чертог Ерлика" loading="lazy"><figcaption>Чертог Ерлика</figcaption></figure></a>
+        <a href="../assets/img/v11-crown.jpg"><figure><img src="../assets/img/v11-crown.jpg" alt="Крона Байтерека" loading="lazy"><figcaption>Крона Байтерека</figcaption></figure></a>
+        <a href="../assets/img/v11-steppe.jpg"><figure><img src="../assets/img/v11-steppe.jpg" alt="Осквернённая степь" loading="lazy"><figcaption>Осквернённая степь</figcaption></figure></a>
+        <a href="../assets/img/v11-camp.jpg"><figure><img src="../assets/img/v11-camp.jpg" alt="Совет стойбища" loading="lazy"><figcaption>Совет стойбища: постройки и испытания</figcaption></figure></a>
       </div>
     </div>
   </section>
